@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>BOGO Offer Cards</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="wrap">
+      <h1 class="headline">YAY! It’s BOGO</h1>
+
+      <form class="offer-group" id="offerForm">
+        <fieldset class="offers" aria-label="Select a bundle">
+          <label
+            class="offer-card"
+            data-units="1"
+            data-final="10"
+            data-compare="24"
+          >
+            <input
+              class="vh-radio"
+              type="radio"
+              name="offer"
+              aria-label="1 Unit, 10% Off, $10.00 USD"
+            />
+            <div class="card-body">
+              <div class="left">
+                <div class="title">
+                  <span class="radio"></span>
+                  <strong>1 Unit</strong>
+                  <span class="pill">10% Off</span>
+                </div>
+                <div class="subtitle">Standard Price</div>
+              </div>
+              <div class="right">
+                <div class="price">$10.00 USD</div>
+                <div class="compare">$24.00 USD</div>
+              </div>
+            </div>
+            <div class="variants" aria-hidden="true"></div>
+          </label>
+
+          <label
+            class="offer-card popular selected"
+            data-units="2"
+            data-final="18"
+            data-compare="24"
+          >
+            <input
+              class="vh-radio"
+              type="radio"
+              name="offer"
+              checked
+              aria-label="2 Unit, 20% Off, $18.00 USD"
+            />
+            <div class="popular-ribbon">MOST POPULAR</div>
+            <div class="card-body">
+              <div class="left">
+                <div class="title">
+                  <span class="radio"></span>
+                  <strong>2 Unit</strong>
+                  <span class="pill">20% Off</span>
+                </div>
+              </div>
+              <div class="right">
+                <div class="price">$18.00 USD</div>
+                <div class="compare">$24.00 USD</div>
+              </div>
+            </div>
+            <div class="variants" aria-hidden="false"></div>
+          </label>
+
+          <label
+            class="offer-card"
+            data-units="3"
+            data-final="24"
+            data-compare="24"
+          >
+            <input
+              class="vh-radio"
+              type="radio"
+              name="offer"
+              aria-label="3 Unit, 30% Off, $24.00 USD"
+            />
+            <div class="card-body">
+              <div class="left">
+                <div class="title">
+                  <span class="radio"></span>
+                  <strong>3 Unit</strong>
+                  <span class="pill">30% Off</span>
+                </div>
+              </div>
+              <div class="right">
+                <div class="price">$24.00 USD</div>
+                <div class="compare">$24.00 USD</div>
+              </div>
+            </div>
+            <div class="variants" aria-hidden="true"></div>
+          </label>
+        </fieldset>
+      </form>
+
+      <div class="summary">
+        <div class="free" id="freeDelivery">Free Delivery</div>
+        <div class="total">
+          Total : <span id="totalPrice" aria-live="polite">$18.00 USD</span>
+        </div>
+      </div>
+
+      <button class="cta" id="addToCart" type="button">+ Add to Cart</button>
+      <footer class="foot">© Powered by Pumper</footer>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
